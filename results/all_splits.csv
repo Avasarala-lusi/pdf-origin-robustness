@@ -1,0 +1,126 @@
+split,model,condition,accuracy,macro_f1
+0,Image size only,Clean,0.9721,0.979
+0,SVM,Clean,0.9832,0.9874
+0,SVM,Noise,0.9832,0.9874
+0,SVM,JPEG,0.9832,0.9874
+0,SVM,Low resolution,0.5531,0.5546
+0,SVM,Crop,0.9218,0.9408
+0,SVM,4-bit color,0.9777,0.9832
+0,Linear (SGD),Clean,0.9944,0.9958
+0,Linear (SGD),Noise,0.9944,0.9958
+0,Linear (SGD),JPEG,0.9944,0.9958
+0,Linear (SGD),Low resolution,0.9777,0.9832
+0,Linear (SGD),Crop,0.5642,0.6073
+0,Linear (SGD),4-bit color,0.9106,0.8704
+0,Random forest,Clean,0.9832,0.9874
+0,Random forest,Noise,0.9832,0.9874
+0,Random forest,JPEG,0.9832,0.9874
+0,Random forest,Low resolution,0.8547,0.8043
+0,Random forest,Crop,0.5475,0.5439
+0,Random forest,4-bit color,0.9832,0.9874
+0,Neural network,Clean,0.9888,0.9916
+0,Neural network,Noise,0.9832,0.9874
+0,Neural network,JPEG,0.9888,0.9916
+0,Neural network,Low resolution,0.9609,0.9706
+0,Neural network,Crop,0.5698,0.6276
+0,Neural network,4-bit color,0.6369,0.587
+1,Image size only,Clean,0.9944,0.9958
+1,SVM,Clean,0.9944,0.9958
+1,SVM,Noise,1.0,1.0
+1,SVM,JPEG,0.9944,0.9958
+1,SVM,Low resolution,0.5531,0.5546
+1,SVM,Crop,0.9665,0.9748
+1,SVM,4-bit color,0.9944,0.9958
+1,Linear (SGD),Clean,1.0,1.0
+1,Linear (SGD),Noise,0.9944,0.9897
+1,Linear (SGD),JPEG,1.0,1.0
+1,Linear (SGD),Low resolution,0.9888,0.9916
+1,Linear (SGD),Crop,0.5754,0.6192
+1,Linear (SGD),4-bit color,0.905,0.8628
+1,Random forest,Clean,1.0,1.0
+1,Random forest,Noise,1.0,1.0
+1,Random forest,JPEG,1.0,1.0
+1,Random forest,Low resolution,0.8659,0.813
+1,Random forest,Crop,0.5978,0.6079
+1,Random forest,4-bit color,1.0,1.0
+1,Neural network,Clean,0.9888,0.9916
+1,Neural network,Noise,0.9888,0.9916
+1,Neural network,JPEG,0.9888,0.9916
+1,Neural network,Low resolution,0.9609,0.9706
+1,Neural network,Crop,0.6034,0.6635
+1,Neural network,4-bit color,0.9888,0.9916
+2,Image size only,Clean,0.9888,0.9916
+2,SVM,Clean,0.9944,0.9958
+2,SVM,Noise,0.9944,0.9958
+2,SVM,JPEG,0.9944,0.9958
+2,SVM,Low resolution,0.5531,0.5546
+2,SVM,Crop,0.9162,0.9366
+2,SVM,4-bit color,0.9944,0.9958
+2,Linear (SGD),Clean,0.9944,0.9958
+2,Linear (SGD),Noise,0.9944,0.9958
+2,Linear (SGD),JPEG,0.9944,0.9958
+2,Linear (SGD),Low resolution,0.9721,0.979
+2,Linear (SGD),Crop,0.5754,0.622
+2,Linear (SGD),4-bit color,0.9497,0.9193
+2,Random forest,Clean,0.9944,0.9958
+2,Random forest,Noise,0.9944,0.9958
+2,Random forest,JPEG,0.9944,0.9958
+2,Random forest,Low resolution,0.8659,0.786
+2,Random forest,Crop,0.5475,0.5725
+2,Random forest,4-bit color,0.9944,0.9958
+2,Neural network,Clean,0.9832,0.9874
+2,Neural network,Noise,0.9832,0.9874
+2,Neural network,JPEG,0.9832,0.9874
+2,Neural network,Low resolution,0.9441,0.9581
+2,Neural network,Crop,0.5922,0.6774
+2,Neural network,4-bit color,0.9665,0.9687
+3,Image size only,Clean,0.9832,0.9874
+3,SVM,Clean,0.9888,0.9916
+3,SVM,Noise,0.9888,0.9916
+3,SVM,JPEG,0.9888,0.9916
+3,SVM,Low resolution,0.5531,0.5546
+3,SVM,Crop,0.9218,0.9409
+3,SVM,4-bit color,0.9888,0.9916
+3,Linear (SGD),Clean,1.0,1.0
+3,Linear (SGD),Noise,1.0,1.0
+3,Linear (SGD),JPEG,1.0,1.0
+3,Linear (SGD),Low resolution,0.9832,0.9874
+3,Linear (SGD),Crop,0.6201,0.6854
+3,Linear (SGD),4-bit color,0.9497,0.9192
+3,Random forest,Clean,0.9944,0.9958
+3,Random forest,Noise,0.9944,0.9958
+3,Random forest,JPEG,0.9944,0.9958
+3,Random forest,Low resolution,0.8771,0.8721
+3,Random forest,Crop,0.6034,0.6336
+3,Random forest,4-bit color,0.9888,0.9855
+3,Neural network,Clean,0.9777,0.9832
+3,Neural network,Noise,0.9721,0.9728
+3,Neural network,JPEG,0.9777,0.9832
+3,Neural network,Low resolution,0.9553,0.9601
+3,Neural network,Crop,0.6704,0.7512
+3,Neural network,4-bit color,0.8994,0.8578
+4,Image size only,Clean,0.9832,0.9874
+4,SVM,Clean,0.9777,0.9832
+4,SVM,Noise,0.9777,0.9832
+4,SVM,JPEG,0.9777,0.9832
+4,SVM,Low resolution,0.5531,0.5546
+4,SVM,Crop,0.9441,0.958
+4,SVM,4-bit color,0.9777,0.9832
+4,Linear (SGD),Clean,1.0,1.0
+4,Linear (SGD),Noise,1.0,1.0
+4,Linear (SGD),JPEG,1.0,1.0
+4,Linear (SGD),Low resolution,0.9888,0.9916
+4,Linear (SGD),Crop,0.5531,0.6186
+4,Linear (SGD),4-bit color,0.9553,0.9269
+4,Random forest,Clean,0.9832,0.9874
+4,Random forest,Noise,0.9832,0.9874
+4,Random forest,JPEG,0.9832,0.9874
+4,Random forest,Low resolution,0.8324,0.7882
+4,Random forest,Crop,0.5642,0.5634
+4,Random forest,4-bit color,0.9832,0.9874
+4,Neural network,Clean,0.9888,0.9916
+4,Neural network,Noise,0.9944,0.9958
+4,Neural network,JPEG,0.9888,0.9916
+4,Neural network,Low resolution,0.8715,0.9017
+4,Neural network,Crop,0.5754,0.6174
+4,Neural network,4-bit color,0.9721,0.979

@@ -1,0 +1,73 @@
+model,condition,actual,Word,Google Docs,Python
+SVM,Clean,Word,398,2,0
+SVM,Clean,Google Docs,9,386,0
+SVM,Clean,Python,0,0,100
+SVM,Noise,Word,399,1,0
+SVM,Noise,Google Docs,9,386,0
+SVM,Noise,Python,0,0,100
+SVM,JPEG,Word,398,2,0
+SVM,JPEG,Google Docs,9,386,0
+SVM,JPEG,Python,0,0,100
+SVM,Low resolution,Word,0,400,0
+SVM,Low resolution,Google Docs,0,395,0
+SVM,Low resolution,Python,0,0,100
+SVM,Crop,Word,395,5,0
+SVM,Crop,Google Docs,54,341,0
+SVM,Crop,Python,0,0,100
+SVM,4-bit color,Word,398,2,0
+SVM,4-bit color,Google Docs,10,385,0
+SVM,4-bit color,Python,0,0,100
+Linear (SGD),Clean,Word,399,1,0
+Linear (SGD),Clean,Google Docs,1,394,0
+Linear (SGD),Clean,Python,0,0,100
+Linear (SGD),Noise,Word,399,1,0
+Linear (SGD),Noise,Google Docs,1,393,1
+Linear (SGD),Noise,Python,0,0,100
+Linear (SGD),JPEG,Word,399,1,0
+Linear (SGD),JPEG,Google Docs,1,394,0
+Linear (SGD),JPEG,Python,0,0,100
+Linear (SGD),Low resolution,Word,394,6,0
+Linear (SGD),Low resolution,Google Docs,10,385,0
+Linear (SGD),Low resolution,Python,0,0,100
+Linear (SGD),Crop,Word,69,327,4
+Linear (SGD),Crop,Google Docs,47,348,0
+Linear (SGD),Crop,Python,0,0,100
+Linear (SGD),4-bit color,Word,379,0,21
+Linear (SGD),4-bit color,Google Docs,1,357,37
+Linear (SGD),4-bit color,Python,0,0,100
+Random forest,Clean,Word,400,0,0
+Random forest,Clean,Google Docs,8,387,0
+Random forest,Clean,Python,0,0,100
+Random forest,Noise,Word,400,0,0
+Random forest,Noise,Google Docs,8,387,0
+Random forest,Noise,Python,0,0,100
+Random forest,JPEG,Word,400,0,0
+Random forest,JPEG,Google Docs,8,387,0
+Random forest,JPEG,Python,0,0,100
+Random forest,Low resolution,Word,326,74,0
+Random forest,Low resolution,Google Docs,5,390,0
+Random forest,Low resolution,Python,1,46,53
+Random forest,Crop,Word,45,355,0
+Random forest,Crop,Google Docs,8,387,0
+Random forest,Crop,Python,0,20,80
+Random forest,4-bit color,Word,400,0,0
+Random forest,4-bit color,Google Docs,8,386,1
+Random forest,4-bit color,Python,0,0,100
+Neural network,Clean,Word,394,6,0
+Neural network,Clean,Google Docs,7,388,0
+Neural network,Clean,Python,0,0,100
+Neural network,Noise,Word,395,5,0
+Neural network,Noise,Google Docs,8,386,1
+Neural network,Noise,Python,0,0,100
+Neural network,JPEG,Word,394,6,0
+Neural network,JPEG,Google Docs,7,388,0
+Neural network,JPEG,Python,0,0,100
+Neural network,Low resolution,Word,364,36,0
+Neural network,Low resolution,Google Docs,18,376,1
+Neural network,Low resolution,Python,0,0,100
+Neural network,Crop,Word,107,293,0
+Neural network,Crop,Google Docs,63,332,0
+Neural network,Crop,Python,0,0,100
+Neural network,4-bit color,Word,334,10,56
+Neural network,4-bit color,Google Docs,6,365,24
+Neural network,4-bit color,Python,0,0,100

@@ -1,0 +1,7 @@
+model_a,model_b,only_a_right,only_b_right,p_value
+SVM,Linear (SGD),0,2,0.5
+SVM,Random forest,0,0,1.0
+SVM,Neural network,1,2,1.0
+Linear (SGD),Random forest,2,0,0.5
+Linear (SGD),Neural network,1,0,1.0
+Random forest,Neural network,1,2,1.0

@@ -1,0 +1,26 @@
+model,condition,accuracy_mean,accuracy_sd,accuracy_min,macro_f1_mean
+Image size only,Clean,0.9844,0.0074,0.9721,0.9883
+SVM,Clean,0.9877,0.0065,0.9777,0.9908
+SVM,Noise,0.9888,0.0079,0.9777,0.9916
+SVM,JPEG,0.9877,0.0065,0.9777,0.9908
+SVM,Low resolution,0.5531,0.0,0.5531,0.5546
+SVM,Crop,0.9341,0.0188,0.9162,0.9502
+SVM,4-bit color,0.9866,0.0076,0.9777,0.9899
+Linear (SGD),Clean,0.9978,0.0027,0.9944,0.9983
+Linear (SGD),Noise,0.9966,0.0027,0.9944,0.9963
+Linear (SGD),JPEG,0.9978,0.0027,0.9944,0.9983
+Linear (SGD),Low resolution,0.9821,0.0065,0.9721,0.9866
+Linear (SGD),Crop,0.5777,0.0228,0.5531,0.6305
+Linear (SGD),4-bit color,0.9341,0.0216,0.905,0.8997
+Random forest,Clean,0.9911,0.0067,0.9832,0.9933
+Random forest,Noise,0.9911,0.0067,0.9832,0.9933
+Random forest,JPEG,0.9911,0.0067,0.9832,0.9933
+Random forest,Low resolution,0.8592,0.0152,0.8324,0.8127
+Random forest,Crop,0.5721,0.0241,0.5475,0.5842
+Random forest,4-bit color,0.9899,0.0065,0.9832,0.9912
+Neural network,Clean,0.9855,0.0045,0.9777,0.9891
+Neural network,Noise,0.9844,0.0074,0.9721,0.987
+Neural network,JPEG,0.9855,0.0045,0.9777,0.9891
+Neural network,Low resolution,0.9385,0.0341,0.8715,0.9522
+Neural network,Crop,0.6022,0.0361,0.5698,0.6674
+Neural network,4-bit color,0.8927,0.1315,0.6369,0.8768
